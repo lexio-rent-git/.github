@@ -30,10 +30,10 @@ Nous publions ici les moteurs de calcul et de génération qui font tourner nos 
 
 | Dépôt | Ce que c'est | Version en ligne |
 |---|---|---|
-| **simulateur-tvs** | Moteur de calcul des taxes annuelles sur l'affectation des véhicules de tourisme (ex-TVS) | [Simulateur TVS](https://lexio.rent/outils/simulateur-tvs) |
-| **calcul-avantage-en-nature** | Calcul de l'avantage en nature véhicule (forfait et réel, régimes avant/après février 2025) | [Simulateur AEN](https://lexio.rent/outils/simulateur-avantage-en-nature-vehicule) |
-| **lettre-contestation-amende** | Générateur de lettres de contestation d'amende (délais, consignation, désignation du locataire) | [Générateur de lettre](https://lexio.rent/outils/lettre-contestation-amende) |
-| **contrat-location-vehicule** | Générateur de contrat de location de véhicule (pro→particulier, pro→pro, entre particuliers) | [Générateur de contrat](https://lexio.rent/outils/modele-contrat-location-voiture) |
+| **[simulateur-tvs](https://github.com/lexio-rent-git/simulateur-tvs)** | Moteur de calcul des taxes annuelles sur l'affectation des véhicules de tourisme (ex-TVS) | [Simulateur TVS](https://lexio.rent/outils/simulateur-tvs) |
+| **[calcul-avantage-en-nature](https://github.com/lexio-rent-git/calcul-avantage-en-nature)** | Calcul de l'avantage en nature véhicule (forfait et réel, régimes avant/après février 2025) | [Simulateur AEN](https://lexio.rent/outils/simulateur-avantage-en-nature-vehicule) |
+| **[lettre-contestation-amende](https://github.com/lexio-rent-git/lettre-contestation-amende)** | Générateur de lettres de contestation d'amende (délais, consignation, désignation du locataire) | [Générateur de lettre](https://lexio.rent/outils/lettre-contestation-amende) |
+| **[contrat-location-vehicule](https://github.com/lexio-rent-git/contrat-location-vehicule)** | Générateur de contrat de location de véhicule (pro→particulier, pro→pro, entre particuliers) | [Générateur de contrat](https://lexio.rent/outils/modele-contrat-location-voiture) |
 
 Nous maintenons aussi une dizaine d'[observatoires de données publiques](https://lexio.rent/outils) sur les parcs de véhicules (France, Belgique, Luxembourg, Suisse, Roumanie), les ZFE et le contrôle technique.
 
