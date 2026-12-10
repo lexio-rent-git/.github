@@ -2,25 +2,25 @@
 
 **Le logiciel de location de voiture et d'utilitaire pour loueurs professionnels.**
 
-Planning, contrats, état des lieux photo, facturation : [Lexio](https://lexio.rent) réunit dans un seul outil tout ce qu'il faut pour gérer une activité de location de véhicules — de l'agence indépendante au réseau multi-agences.
+Planning, contrats, état des lieux photo, facturation : [Lexio](https://lexio.rent) réunit dans un seul outil tout ce qu'il faut pour gérer une activité de location de véhicules — pour les loueurs indépendants, quelle que soit la taille de leur flotte.
 
-➡️ **[Essayer Lexio gratuitement pendant 14 jours](https://lexio.rent)** — sans carte bancaire.
+➡️ **[Essayer Lexio gratuitement pendant 14 jours](https://lexio.rent)** — carte bancaire demandée à l'inscription, aucun débit pendant l'essai.
 
 ---
 
 ## Ce que fait Lexio
 
 **📅 Planning de flotte**
-Vue d'ensemble de tous les véhicules, couleurs par statut (réservé, en cours, entretien), multi-agences et multi-agents avec rôles précis, export calendrier pour l'équipe terrain.
+Vue d'ensemble de tous les véhicules, couleurs par statut (réservé, en cours, entretien), plusieurs lieux de départ et de retour, plusieurs utilisateurs avec rôles précis, export calendrier pour l'équipe terrain.
 
 **📸 État des lieux photo**
-Photos par zone avec annotations et horodatage automatique, comparatif départ/retour côte à côte, signature tactile intégrée à valeur légale. Données stockées et protégées en France.
+Photos par zone avec annotations et horodatage automatique, comparatif départ/retour côte à côte, signature tactile intégrée à valeur légale. Données hébergées principalement à Paris.
 
 **📄 Contrats de location**
 Contrats générés automatiquement à partir de la réservation, signés sur tablette ou mobile.
 
 **🧾 Facturation**
-Grille tarifaire multi-critères, devis en ligne converti en facture en un clic, intégration Stripe et Pennylane, factures conformes à la réforme 2026 (Factur-X).
+Grille tarifaire multi-critères, devis en ligne converti en facture en un clic, paiement en ligne via Stripe, factures PDF transmises automatiquement à Pennylane.
 
 ---
 
